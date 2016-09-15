@@ -10,3 +10,5 @@ I have created an application login through Facebook which is an easiest way tha
 from the following link). One of them should be from the list of knowledge services.
 
 I have used "Walmart API" for getting of the product list of your wish and got the sentiment analysis using "Uclassify API". Please look through the below link for screenshots of the work![hit the link for screenshots](https://www.dropbox.com/sh/x0j1lnsutdktc6z/AACXULn4ENJg81Gx8G-rgjwFa?dl=0)
+
+[https://www.dropbox.com/sh/x0j1lnsutdktc6z/AACXULn4ENJg81Gx8G-rgjwFa?dl=0](click here for screenshots)
